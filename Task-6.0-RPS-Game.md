@@ -2,7 +2,7 @@
 This program plays a computerised version of Rock, Paper, Scissors.
 
 # Screenshots
-EricConsoleApp/images/T6_Screen1.JPG
+
 # Testing
 | Test  | Data  | Expected  | Actual  | Comment  |
 |---|---|---|---|---|
