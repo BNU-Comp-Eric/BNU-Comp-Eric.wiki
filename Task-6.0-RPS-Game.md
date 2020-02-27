@@ -15,3 +15,5 @@ This program plays a computerised version of Rock, Paper, Scissors.
 | Draw  | Player = Scissors, Computer = Scissors  | Draw  | Draw  | OK  |
 | Win  | Player = Rock, Computer = Scissors  | Win  | Win  | OK  |
 | Lose  | Player = Paper, Computer = Scissors  | Lose  | Lose  | OK  |
+
+# Success Evaluation
