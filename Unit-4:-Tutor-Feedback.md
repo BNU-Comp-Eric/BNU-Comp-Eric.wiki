@@ -37,7 +37,7 @@ Good constructor, but no full documentation, use cases, classes, testing
 # Task 4.4 BMI (4/5)
 | Reason| Deductions| Comment |
 |---|:-:|:-:
-| Documentation  |  1.0 |  Good |
+| Documentation  |  1.0 |  missing |
 | Block Comments  |  0 |  Good |
 | Poor Names  | 0  |  Good Naming |
 | Poor Layout  | 0  | Excellent Layout  |
