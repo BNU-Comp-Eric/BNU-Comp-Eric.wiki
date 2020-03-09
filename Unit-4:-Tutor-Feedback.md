@@ -22,25 +22,26 @@ Excellent
 ## Comments
 Excellent
 
-# Task 4.3 Chapter 2 (5/5)
+# Task 4.3 Constructor (4/5)
 | Reason| Deductions| Comment |
 |---|:-:|:-:
-| Documentation  |  0 |  Good |
+| Documentation  |  1.0 |  Missing |
 | Block Comments  |  0 |  Good |
 | Poor Names  | 0  |  Good Naming |
 | Poor Layout  | 0  | Excellent Layout  |
 | Poor Structure  | 0  | Good  |
 | Code Not Working  | 0  | Code works fully  |
 ## Comments
-Good constructor
+Good constructor, but no full documentation, use cases, classes, testing
 
-# Task 4.4 BMI (5/5)
+# Task 4.4 BMI (4/5)
 | Reason| Deductions| Comment |
 |---|:-:|:-:
-| Documentation  |  0 |  Good |
+| Documentation  |  1.0 |  Good |
 | Block Comments  |  0 |  Good |
 | Poor Names  | 0  |  Good Naming |
 | Poor Layout  | 0  | Excellent Layout  |
 | Poor Structure  | 0  | Good  |
 | Code Not Working  | 0  | Code works fully  |
 ## Comments
+No documentation
